@@ -464,7 +464,7 @@ export default function Home() {
           >
             <LinkedinIcon size={18} />
           </a>
-          <a href="#contact" aria-label="Email">
+          <a href="mailto:suvarajbalakrishnan@gmail.com" aria-label="Email">
             <Mail size={18} />
           </a>
         </div>
